@@ -1,0 +1,602 @@
+@import url(https://db.onlinewebfonts.com/c/5ae0d9c749ccdb7fe879e269f53c16e4?family=Fazeta-BlackDisplay);
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Instrument Sans", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header { 
+    background-color: black;
+    padding: 0px 120px 0px 120px;
+    position: relative;
+}
+
+header li a {
+    text-decoration:none;
+    color: #ECE9DF;
+    font-size: 22px;
+}
+
+header ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav ul li a { 
+    position: relative;
+    top: 22px;
+}
+
+header li {
+    display: inline;
+    justify-content:center;
+    align-items: center;
+}
+
+header .esquerda {
+    display: flex;
+    justify-content:end;
+}
+
+header .esquerda ul {
+    display: flex;
+    position: relative;
+    bottom: 25px;
+    gap: 20px;
+}
+
+#login {
+    background-color: black;
+    border: 2px solid;
+    color: #FFF;
+    border-radius: 30px;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: large;
+    font-weight: 500;
+}
+
+#registro {
+    background-color: #ECE9DF;
+    border: 2px solid;
+    font-size: large;
+    font-weight: 500;
+    color: Black;
+    border-radius: 30px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#login:hover {
+    background-color: rgb(166, 22, 22);
+    border: 2px solid;
+    color: white;
+    border-color: rgb(166, 22, 22);
+    border-radius: 30px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#registro:hover {
+    background-color: rgb(166, 22, 22);
+    border: 2px solid;
+    color: white;
+    border-color: rgb(166, 22, 22);
+    border-radius: 30px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+header li a:hover {
+    color: rgb(166, 22, 22);
+}
+
+
+article h2 {
+    padding: 12px;
+    display: flex;
+    background-color:#8D0B41;
+    align-items: center;
+    color: #ECE9DF;
+    font-weight: 200;
+    font-size:17px ;
+    justify-content: center;
+}
+
+article #classicos {
+    background-color: #ECE9DF;
+    padding: 0px 0px 0px 168px;
+
+}
+
+article #classicos h3{
+    bottom: 520px;
+    font-size: 28px;
+    font-weight: 500;
+    display: flex;
+    position: relative;
+}
+
+article #classicos h1 {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 800;
+    font-size: 50px;
+    bottom: 500px;
+    position: relative;
+}
+
+article #classicos .lado {
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+article #classicos a button {
+    background-color:rgb(166, 22, 22);
+    color: white;
+    border: 2px solid rgb(166, 22, 22);
+    border-color: rgb(166, 22, 22);
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 18px 70px;
+    position: relative;
+    bottom: 400px;
+    cursor: pointer;
+}
+
+article #classicos a button:hover {
+    background-color: rgb(190, 26, 26);
+}
+
+article #box {
+    background-color: #8D0B41;
+    position: relative;
+    bottom: 330px;
+    padding:30px 160px 30px 160px;
+}
+
+article #box h3 {
+    color: #B599B4;
+    position: relative;
+    bottom: 750px;
+    right: -900px;
+    font-size: 24px;
+    font-weight: 600;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+article #box h1 {
+    color: #ECE9DF;
+    position: relative;
+    bottom:700px;
+    font-family: "Fazeta-BlackDisplay";
+    left: 900px;
+    font-size: 80px;
+}
+
+article #box h6 {
+    position: relative;
+    bottom: 700px ;
+    font-weight: 600;
+    left: 900px;
+    color: #ECE9DF;
+    font-family: 'gstatic';
+    font-size: 45px;
+}
+
+article #box h4 {
+    position: relative;
+    bottom: 650px;
+    left: 900px;
+    color: #B599B4;
+    font-size: 32px;
+    font-weight: 100;
+}
+
+article #box h5 {
+    position: relative;
+    bottom: 600px;
+    color: #ECE9DF;
+    left: 900px;
+    font-size: 22px;
+    font-weight: 100;
+}
+
+article #box a .btnsb {
+    position: relative;
+    bottom: 550px;
+    left: 920px;
+    background-color: rgb(46, 138, 112);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid rgb(46, 138, 112);
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+} 
+
+article #box a .btnsb:hover {
+    position: relative;
+    bottom: 550px;
+    left: 920px;
+    background-color: rgb(31, 97, 78);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid rgb(31, 97, 78);
+    font-weight: 600;
+    font-size: 18px;
+} 
+
+article #box a .btngob {
+    position: relative;
+    bottom: 550px;
+    left: 940px;
+    background-color: rgb(172, 18, 18);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid rgb(172, 18, 18);
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+} 
+
+article #box a .btngob:hover {
+    position: relative;
+    bottom: 550px;
+    left: 940px;
+    background-color: rgb(190, 26, 26);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid rgb(190, 26, 26);
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+} 
+
+article .art4 {
+    background-color: #ECE9DF;
+    position: relative;
+    bottom: 700px;
+    padding:400px 160px 400px 160px;
+}
+
+article .art4 h1{
+    position: relative;
+    left: 360px;
+    font-family: "Fazeta-BlackDisplay";
+    font-size: 42px;
+    bottom: 330px;
+    font-weight: 200;
+}
+
+article .art4 h5 {
+    position: relative;
+    left: 300px;
+    bottom: 150px;
+    font-size: 24px;
+    font-weight: 200;
+}
+
+article .art4 h3 {
+    position: relative;
+    left: 900px;
+    bottom: 295px;
+    font-size: 24px;
+    font-weight: 200;
+}
+
+article .art4 a button {
+    position: relative;
+    bottom: 200px;
+    left: 650px;
+    background-color: #ac0707;
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid #ac0707;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+article .art4 a button:hover {
+    position: relative;
+    bottom: 200px;
+    left: 650px;
+    background-color: #d30909;
+    color: white;
+    padding: 16px 40px;
+    border-radius: 30px;
+    border: 2px solid #ac0707;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+article .art4 img {
+    position: relative;
+    left: -170px;
+    bottom: 150px;
+}
+
+article .art4 h4{
+    position: relative;
+    bottom: 100px;
+    left: 600px;
+    font-size: 32px;
+    font-weight: 100;
+}
+
+article .art4 span img {
+    position: relative;
+    left:0px;
+    top: 20px;
+}
+
+article .art4 .verificado {
+    padding: 0px 30px;
+    background-color: white;
+    width: 400px;
+    height: 250px;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+article .art4 .verificado h3 {
+    position: relative;
+    top: 30px;
+    left: 10px;
+    color: #ac0707;
+}
+
+article .art4 .verificado h4 {
+    position: relative;
+    top: 50px;
+    left: 10px;
+    color: #ac0707;
+    font-size:22px ;
+}
+
+article .art4 .casa h3 {
+    position: relative;
+    bottom: -20px;
+    left: 0px; 
+    color: #ac0707;
+}
+
+article .art4 .casa img {
+    position: relative;
+    bottom:-15px;
+    left: -5px;
+}
+
+article .art4 .casa h4 {
+    position: relative;
+    bottom: -38px;
+    left: 0px;
+    font-size: 22px;
+    color: #ac0707;
+}
+
+article .art4 .casa {
+    position: relative;
+    left: 590px;
+    bottom: 250px;
+    padding: 0px 30px;
+    background-color: white;
+    width: 400px;
+    height: 250px;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+article .art4 .biblioteca{
+    position: relative;
+    left: 1160px;
+    bottom: 500px;
+    padding: 0px 30px 0px 30px;
+    background-color: white;
+    width: 400px;
+    height: 250px;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+article .art4 .biblioteca img {
+    position: relative;
+    bottom: -20px;
+    left: 5px;
+}
+
+article .art4 .biblioteca h3 {
+    position: relative;
+    bottom: -34px;
+    left: 00px;
+    color: #ac0707;
+}
+
+article .art4 .biblioteca h4 {
+    position: relative;
+    left: 0px;
+    font-size: 22px;
+    bottom: -50px;
+    color: #ac0707;
+}
+
+article .art4 #btnplanos {
+    position: relative;
+    bottom: -200px;
+    left: -550px;
+}
+
+article .art5 {
+    background-color: rgb(15, 15, 15);
+    position: relative;
+    bottom: 1200px;
+}
+
+article .art5 h3 {
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 32px;
+    font-weight: 100;
+    justify-content: center;
+    display: flex;
+    padding-top: 150px;
+    padding-bottom:150px ;
+}
+
+article .art5  .planinhos h5{
+    color: #ac0707;
+    justify-content: center;
+    display: flex;
+    font-size: 22px;
+    font-weight: 200;
+}
+
+article .art5 .planinhos h1 {
+    font-family: "Fazeta-BlackDisplay";
+    color: #ECE9DF;
+    display: flex;
+    justify-content: center;
+    font-size: 64px;
+}
+
+article .art5 .um h3 {
+    position: relative;
+    bottom: 300px;
+    left: -660px;
+}
+
+article .art5 .um h1 {
+    position: relative;
+    left:-800px;
+    bottom: -100;
+    padding: 150px;
+}
+
+article .art5 .um h1,
+article .art5 .dois h1,
+article .art5 .tres h1 {
+    color: #ac0707;
+    display: flex;
+    justify-content: center;
+    font-size: 52px;
+    font-weight: 100;
+}
+
+article .art5 .um h3,
+article .art5 .dois h3,
+article .art5 .tres h3 {
+    color: #ac0707;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+article .art5 .um h4,
+article .art5 .dois h4,
+article .art5 .tres h4 {
+    color:#ECE9DF;
+    display: flex;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 100;
+}
+
+article .art5 h4 {
+    color: #ac0707;
+    font-weight:100;
+    font-size: 53px;
+    justify-content: flex-end;
+    display: flex;
+}
+
+article .art5 .branco {
+    color: white;
+    position: relative;
+    bottom: -50px;
+    left: -180px;
+}
+
+article .art5 .um h4 {
+    position: relative;
+    bottom: 400px;
+    left: -620px;
+    font-size: 18px;
+}
+
+article .art5 .dois h1 {
+    color: #ac0707;
+    position: relative;
+    bottom: 585px;
+    left: -215px;
+}
+
+article .art5 .dois h3 {
+    color: #ac0707;
+    position: relative;
+    bottom: 735px;
+    left: -160px;
+}
+
+article .art5 .dois h4 {
+    position: relative;
+    bottom: 835px;
+    left: -60px;
+    font-size: 18px;
+}
+
+article .art5 .tres h1 {
+    color: #ac0707;
+    position: relative;
+    bottom: 1020px;
+    left: 250px;
+}
+
+article .art5 .tres h3 {
+    color: #ac0707;
+    position: relative;
+    bottom: 1171px;
+    left: 312px;
+}
+
+article .art5 .tres h4 {
+    position: relative;
+    bottom: 1273px;
+    left: 400px;
+    font-size: 18px;
+}
+
+.frete {
+    position:relative;
+    bottom: -250px;
+    left: -350px;
+}
+
+article .art5 .frete h4 {
+    font-size: 42px;
+    font-weight: 100;
+    color: #d30909;
+}
+
+article .art5 .frete .baixo {
+    position: relative;
+    bottom: -15px;
+    left: -330px;
+}
+
+article .acessos {
+    position: relative;
+    left: 120px;
+}
